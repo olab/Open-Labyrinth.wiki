@@ -1,6 +1,6 @@
 # Welcome to Open Labyrinth Developer Wiki
 
-* [Introduction to Open Labyrinth]
+* [Introduction to Open Labyrinth](https://github.com/olab/Open-Labyrinth/wiki/Introduction-to-Open-Labyrinth)
 * Becoming a Contributor
 * Coding Standards
  * HTML and CSS Standards

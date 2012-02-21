@@ -8,3 +8,5 @@ Medicine and Veterinary Medicine at the University of Edinburgh. This latest ver
 Northern Ontario School of Medicine and the University of Edinburgh as well as input from partners in Canada,
 the UK, Germany, Australia and the US. This guide is intended to act both as user guide and technical
 documentation for the system.
+
+Open Labyrinth v2.6 can be downloaded from SourceForge: http://sourceforge.net/projects/openlabyrinth/

@@ -1,0 +1,1 @@
+Please email info@openlabyrinth.ca if you want to contribute to the redevelopment of OpenLabyrinth into PHP. If you would like a copy of OpenLabyrinth to modify, you are welcome to branch from this GitHub project.

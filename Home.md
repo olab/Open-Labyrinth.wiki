@@ -7,6 +7,6 @@
  * PHP Standards
  * SQL Standards
 * Obtaining Open Labyrinth
- * System Requirements
+ * [System Requirements](https://github.com/olab/Open-Labyrinth/wiki/System-Requirements)
  * [Installing Open Labyrinth](https://github.com/olab/Open-Labyrinth/wiki/Installing-Open-Labyrinth)
  * [Upgrading Open Labyrinth](https://github.com/olab/Open-Labyrinth/wiki/Upgrading-Open-Labyrinth)

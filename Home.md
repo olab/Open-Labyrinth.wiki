@@ -2,6 +2,7 @@
 
 * [Introduction to Open Labyrinth](https://github.com/olab/Open-Labyrinth/wiki/Introduction-to-Open-Labyrinth)
 * [Becoming a Contributor](https://github.com/olab/Open-Labyrinth/wiki/Becoming-A-Contributor)
+* [Licensing Information] (https://github.com/olab/Open-Labyrinth/wiki/License-Information)
 * Coding Standards
  * HTML and CSS Standards
  * PHP Standards

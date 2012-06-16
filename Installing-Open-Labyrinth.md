@@ -5,7 +5,7 @@
 4. Ensure the following directories are writable by PHP, this may mean (if PHP is being run as an Apache module) chmoding the directories to 777.
  * www/application/cache
  * www/application/logs
-4b. IF YOU INSTALLED OPENLAB IN A SUBFOLDER (see issue 54: https://github.com/olab/Open-Labyrinth/issues/54):
+5. IF YOU INSTALLED OPENLAB IN A SUBFOLDER (see issue 54: https://github.com/olab/Open-Labyrinth/issues/54):
  * On line 109 of home.php, write ->execute("home") instead of just ->execute() 
  * On line 83 of application/bootstrap.php, put the name of your subfolder in the Kohanna::init array: 	'base_url'   => '/<your subfolder>',
-5. Visit Open Labyrinth in your web-browser (i.e. http://olab.yourschool.ca), and you should now be able to log in with the default username and password of **admin** / **admin**.
+6. Visit Open Labyrinth in your web-browser (i.e. http://olab.yourschool.ca), and you should now be able to log in with the default username and password of **admin** / **admin**.

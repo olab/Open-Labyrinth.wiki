@@ -7,6 +7,5 @@
  * www/application/logs
 4. Make sure that **mod_rewrite** is activated (or a mod-rewrite equivalent if you are not using apache)
 6. IF YOU INSTALLED OPENLAB IN A SUBFOLDER (see issue 54: https://github.com/olab/Open-Labyrinth/issues/54):
- * On line 83 of application/bootstrap.php, put the name of your subfolder in the Kohanna::init array: 	'base_url'   => '/your_subfolder',
- * In your .htaccess file, make sure that RewriteBase is set to your sublfolder (e.g. RewriteBase /your_subfolder)
+ * On line 83 of application/bootstrap.php, put the name of your subfolder in the Kohanna::init array: 	'base_url'   => '/your_subfolder/',
 7. Visit Open Labyrinth in your web-browser (i.e. http://olab.yourschool.ca), and you should now be able to log in with the default username and password of **admin** / **admin**.

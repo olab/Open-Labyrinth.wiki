@@ -1,1 +1,3 @@
 Please email info@openlabyrinth.ca if you want to contribute to the redevelopment of OpenLabyrinth into PHP. If you would like a copy of OpenLabyrinth to modify, you are welcome to branch from this GitHub project.
+
+You are also welcome to have a look at user stories we are preparing for Olab3, and make suggestions : https://docs.google.com/spreadsheet/ccc?key=0AoozkecdEbIgdGdRdnUxNWxhNEdMOUJoX3NnejVWNWc

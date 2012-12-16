@@ -13,7 +13,7 @@
  * [Upgrading Open Labyrinth](https://github.com/olab/Open-Labyrinth/wiki/Upgrading-Open-Labyrinth)
 * Developer Documentation
  * Twitter Bootstrap Documentation
-  * [Base CSS](http://twitter.github.com/bootstrap/base-css.html)
-  * [Components](http://twitter.github.com/bootstrap/components.html)
-  * [Javascript](http://twitter.github.com/bootstrap/javascript.html)
+   * [Base CSS](http://twitter.github.com/bootstrap/base-css.html)
+   * [Components](http://twitter.github.com/bootstrap/components.html)
+   * [Javascript](http://twitter.github.com/bootstrap/javascript.html)
  * [Breadcrumb Navigation](https://github.com/olab/Open-Labyrinth/wiki/Breadcrumb Navigation)

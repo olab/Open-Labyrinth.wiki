@@ -2,7 +2,7 @@
 
 * [Introduction to Open Labyrinth](https://github.com/olab/Open-Labyrinth/wiki/Introduction-to-Open-Labyrinth)
 * [Becoming a Contributor](https://github.com/olab/Open-Labyrinth/wiki/Becoming-A-Contributor)
-* [License Information] (https://github.com/olab/Open-Labyrinth/wiki/License-Information)
+* [License Information](https://github.com/olab/Open-Labyrinth/wiki/License-Information)
 * Coding Standards
  * HTML and CSS Standards
  * PHP Standards
@@ -11,3 +11,9 @@
  * [System Requirements](https://github.com/olab/Open-Labyrinth/wiki/System-Requirements)
  * [Installing Open Labyrinth](https://github.com/olab/Open-Labyrinth/wiki/Installing-Open-Labyrinth)
  * [Upgrading Open Labyrinth](https://github.com/olab/Open-Labyrinth/wiki/Upgrading-Open-Labyrinth)
+* Developer Documentation
+ * Twitter Bootstrap Documentation
+  * [Base CSS](http://twitter.github.com/bootstrap/base-css.html)
+  * [Components](http://twitter.github.com/bootstrap/components.html)
+  * [Javascript](http://twitter.github.com/bootstrap/javascript.html)
+ * [Breadcrumb Navigation](https://github.com/olab/Open-Labyrinth/wiki/Breadcrumb Navigation)

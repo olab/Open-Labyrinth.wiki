@@ -1,19 +1,19 @@
 # Welcome to Open Labyrinth Developer Wiki
 
 * [Introduction to Open Labyrinth](https://github.com/olab/Open-Labyrinth/wiki/Introduction-to-Open-Labyrinth)
-* [Becoming a Contributor](https://github.com/olab/Open-Labyrinth/wiki/Becoming-A-Contributor)
-* [License Information](https://github.com/olab/Open-Labyrinth/wiki/License-Information)
-* Coding Standards
- * HTML and CSS Standards
- * PHP Standards
- * SQL Standards
+    * [Becoming a Contributor](https://github.com/olab/Open-Labyrinth/wiki/Becoming-A-Contributor)
+    * [License Information](https://github.com/olab/Open-Labyrinth/wiki/License-Information)
 * Obtaining Open Labyrinth
- * [System Requirements](https://github.com/olab/Open-Labyrinth/wiki/System-Requirements)
- * [Installing Open Labyrinth](https://github.com/olab/Open-Labyrinth/wiki/Installing-Open-Labyrinth)
- * [Upgrading Open Labyrinth](https://github.com/olab/Open-Labyrinth/wiki/Upgrading-Open-Labyrinth)
+    * [System Requirements](https://github.com/olab/Open-Labyrinth/wiki/System-Requirements)
+    * [Installing Open Labyrinth](https://github.com/olab/Open-Labyrinth/wiki/Installing-Open-Labyrinth)
+    * [Upgrading Open Labyrinth](https://github.com/olab/Open-Labyrinth/wiki/Upgrading-Open-Labyrinth)
+* Coding Standards
+    * HTML and CSS Standards
+    * PHP Standards
+    * SQL Standards
 * Developer Documentation
- * Twitter Bootstrap Documentation
-   * [Base CSS](http://twitter.github.com/bootstrap/base-css.html)
-   * [Components](http://twitter.github.com/bootstrap/components.html)
-   * [Javascript](http://twitter.github.com/bootstrap/javascript.html)
- * [Breadcrumb Navigation](https://github.com/olab/Open-Labyrinth/wiki/Breadcrumb Navigation)
+    * Twitter Bootstrap Documentation
+        * [Base CSS](http://twitter.github.com/bootstrap/base-css.html)
+        * [Components](http://twitter.github.com/bootstrap/components.html)
+        * [Javascript](http://twitter.github.com/bootstrap/javascript.html)
+    * [Breadcrumb Navigation](https://github.com/olab/Open-Labyrinth/wiki/Breadcrumb-Navigation)

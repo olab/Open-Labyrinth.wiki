@@ -8,7 +8,7 @@
     * [Installing Open Labyrinth](https://github.com/olab/Open-Labyrinth/wiki/Installing-Open-Labyrinth)
     * [Upgrading Open Labyrinth](https://github.com/olab/Open-Labyrinth/wiki/Upgrading-Open-Labyrinth)
 * User guide
-    This wiki is technical documentation. For user documentation, authoring guide etc, please consult the main OpenLabyrinth web site at http://openlabyrinth.ca 
+    * The wiki here on Github is technical documentation. For user documentation, authoring guide etc, please consult the main OpenLabyrinth web site at http://openlabyrinth.ca 
 * Developer Documentation
     * Coding Standards
         * HTML and CSS Standards

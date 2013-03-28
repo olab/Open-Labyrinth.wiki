@@ -3,5 +3,3 @@ Open Labyrinth is free software: you can redistribute it and/or modify it under 
 Open Labyrinth is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.
 
 A copy of the GNU General Public License is available along with Open Labyrinth.  If not, see <http://www.gnu.org/licenses/>.
-
-@copyright Copyright 2012 Open Labyrinth. All Rights Reserved.

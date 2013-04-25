@@ -12,16 +12,16 @@ Look for a section that looks like this: <br/>
    ```AllowOverride None``` <br/>
    ```Order allow,deny``` <br/>
    ```allow from all``` <br/>
-   ```# Uncomment this directive is you want to see apache2's``` <br/>
+   ```# Uncomment this directive if you want to see apache2's``` <br/>
    ```# default start page (in /apache2-default) when you go to /``` <br/>
    ```#RedirectMatch ^/$ /apache2-default/``` <br/>
 ```</Directory>``` <br/>
 You need to modify the line containing ```AllowOverride None``` to read ```AllowOverride All```. This tells Apache that it's okay to allow .htaccess files to over-ride previous directives. You must reload Apache before this change will have an effect: <br/>
 ```sudo /etc/init.d/apache2 reload``` <br/>
 
-## **iOS:**<br/>
+## **Mac OS X:**<br/>
 1. Open the file ```httpd.conf``` located in ```/Applications/MAMP/conf/apache``` in a text editor of your choice (either TextEdit or BBEdit will do). <br/>
-2. Navigate to the end of that file and check if next line is exist: <br/>
+2. Navigate to the end of that file and check if next line exists: <br/>
 ```Include /Applications/MAMP/conf/apache/vhosts.conf``` <br/>
 If not exist skip step 3. <br/>
 3. Open file ```/Applications/MAMP/conf/apache/vhosts.conf``` <br/>

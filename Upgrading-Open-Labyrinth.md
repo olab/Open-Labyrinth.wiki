@@ -1,7 +1,56 @@
-Open Labyrinth 3.0 is still in Alpha and not currently released as such. There is no upgrade or migration path at present from previous versions; however, this will be investigated as subsequent phases roll on.
+## **Using GitHub**<br/>
+If you clone OpenLabyrinth to the web-server folder using GitHub, then follow the next steps:<br/>
+1) Connect to your server using the user name that has root access.<br/>
+2) Change directory to OpenLabyrinth instance. For example:<br/>
+```cd /var/www/Open-Labyrinth```<br/>
+3) Run GitHub command:<br/>
+```git pull```<br/>
+<br/>
+**Note:**<br/>
+If you have the following error (```error: Your local changes.... Aborting```) after running GitHub command, then run command ```git stash save```.<br/>
+After that repeat step 3.<br/>
+<br/>
+4) To update the database just open the next URL in a web browser :<br/>
+_http://PATH_TO_YOUR_OPENLABYRINTH/updateDatabase_<br/>
+<br/>
+If you are not authorized in OpenLabyrinth, you will be redirected to the login page. After you have completed the authorization, you will be redirected to the update module.<br/>
+<br/>
+5) After successful update of the database you will see the next message:<br/>
+_"Database has been successfully updated"_<br/>
+<br/>
+If update package does not include any updates to the database, you will see the next message:<br/>
+_"New updates to the database were not found"_<br/>
+<br/>
+If you come across the error in folder permissions, then read the next page: [How do I make files and folders writable for the web server?](https://github.com/olab/Open-Labyrinth/wiki/How-do-I-make-files-and-folders-writable-for-the-web-server%3F)
+<br/>
 
-For assistance, you can create an issue.
+## **Update manually (for advanced users)**<br/>
 
-As we will be continually rolling out code updates and small fixes here on Github, you will always have access to the latest source code. But at present, there is no automatic patch or update mechanism, beyond that offered by Github. 
-
-We will be crafting an improved update mechanism in the near future. Feel free to help out with this, in this open-source project. 
+If you clone OpenLabyrinth not to the web-server folder and then manually copy folder "www" to your web-server folder, then follow the next steps:<br/>
+<br/>
+1) Open the folder which contains OpenLabyrinth from GitHub.<br/>
+2) Run GitHub command:<br/>
+```git pull```<br/>
+<br/>
+3) Copy all folders and files from "www" folder to folder on your web-server except the next folders and files:<br/><br/>
+_Folders:_<br/>
+-installation<br/>
+-application/config (copy only new files, don't replace old one)<br/>
+<br/>
+_Files:_<br/>
+-install.php<br/>
+-application/bootstrap.php<br/>
+<br/>
+<p></p>
+4) To update the database just open the next URL in a web browser:<br/>
+_http://PATH_TO_YOUR_OPENLABYRINTH/updateDatabase_<br/>
+<br/>
+If you aren't authorized in OpenLabyrinth, you will be redirected to the login page. After you have completed the authorization in OpenLabyrinth, you will be redirected to the update module.<br/>
+<br/>
+5) After successful update of the database you will see the next message:<br/>
+_"Database has been successfully updated"_<br/>
+<br/>
+If update package does not include any updates to the database, you will see the next message:<br/>
+_"New updates to the database were not found"_<br/>
+<br/>
+If you come across the error in folder permissions, then read the next page: [How do I make files and folders writable for the web server?](https://github.com/olab/Open-Labyrinth/wiki/How-do-I-make-files-and-folders-writable-for-the-web-server%3F)

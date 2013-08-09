@@ -17,7 +17,7 @@ You should see an asterisk beside master if you're on the master branch.<br/>
 ```sudo git pull```<br/>
 <br/>
 **Note:**<br/>
-If you have the following error (```error: Your local changes.... Aborting```) after running GitHub command, then run command ```git stash save```.<br/>
+If you have the following error (```error: Your local changes.... Aborting```) after running GitHub command, then run command <br/> ```sudo git stash save```.<br/>
 After that repeat step 5.<br/>
 <br/>
 6) To update the database just open the next URL in a web browser :<br/>

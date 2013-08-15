@@ -13,19 +13,22 @@ If you clone OpenLabyrinth to the web-server folder using GitHub, then follow th
 You should see an asterisk beside master if you're on the master branch.<br/>
 ```* master```<br/>
 <br/>
-5) Do the upgrade to the file system. Run GitHub command:<br/>
+5) Also make sure that that the Git filemode option is disabled in the configuration or just run this command:<br/>
+```sudo git config core.filemode false```<br/>
+<br/>
+6) Do the upgrade to the file system. Run GitHub command:<br/>
 ```sudo git pull```<br/>
 <br/>
 **Note:**<br/>
 If you have the following error (```error: Your local changes.... Aborting```) after running GitHub command, then run command <br/> ```sudo git stash save```.<br/>
 After that repeat step 5.<br/>
 <br/>
-6) To update the database just open the next URL in a web browser :<br/>
+7) To update the database just open the next URL in a web browser :<br/>
 _http://PATH_TO_YOUR_OPENLABYRINTH/updateDatabase_<br/>
 <br/>
 If you are not authorized in OpenLabyrinth, you will be redirected to the login page. After you have completed the authorization, you will be redirected to the update module.<br/>
 <br/>
-7) After successful update of the database you will see the next message:<br/>
+8) After successful update of the database you will see the next message:<br/>
 _"Database has been successfully updated"_<br/>
 <br/>
 If update package does not include any updates to the database, you will see the next message:<br/>

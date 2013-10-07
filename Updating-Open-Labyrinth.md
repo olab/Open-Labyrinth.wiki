@@ -24,7 +24,7 @@ If you have the following error (```error: Your local changes.... Aborting```) a
 After that repeat step 5.<br/>
 <br/>
 7) To update the database just open the next URL in a web browser :<br/>
-_http://PATH_TO_YOUR_OPENLABYRINTH/updateDatabase_<br/>
+http://PATH_TO_YOUR_OPENLABYRINTH/updateDatabase<br/>
 <br/>
 If you are not authorized in OpenLabyrinth, you will be redirected to the login page. After you have completed the authorization, you will be redirected to the update module.<br/>
 <br/>
@@ -57,7 +57,7 @@ _Files:_<br/>
 <br/>
 <p></p>
 4) To update the database just open the next URL in a web browser:<br/>
-_http://PATH_TO_YOUR_OPENLABYRINTH/updateDatabase_<br/>
+http://PATH_TO_YOUR_OPENLABYRINTH/updateDatabase<br/>
 <br/>
 If you aren't authorized in OpenLabyrinth, you will be redirected to the login page. After you have completed the authorization in OpenLabyrinth, you will be redirected to the update module.<br/>
 <br/>

@@ -1,8 +1,11 @@
-1. To install Open Labyrinth you can download a [Zip version](https://github.com/olab/Open-Labyrinth/zipball/master) or clone the [Git repository](git@github.com:olab/Open-Labyrinth.git):
+1. First you need a web server. We have been successful installing OpenLabyrinth onto a several types of web servers including WAMP, MAMP and plain old LAMP (Linux Apache MySQL PHP) boxes. We will describe the commonest vanilla LAMP setup here. 
+2. To install Open Labyrinth you can download a [Zip version](https://github.com/olab/Open-Labyrinth/zipball/master) or clone the [Git repository](git@github.com:olab/Open-Labyrinth.git):
 `git clone git@github.com:olab/Open-Labyrinth.git`. If you clone the repository then skip steps 2-3.
-2. Unzip the archive.
-3. Copy "www" folder to your server (which requires PHP5.3+ and MySQL).
-4. Open in browser URL to your server where located "www" folder and follow the steps of installation in web browser.
+3. Unzip the archive.
+4. Copy "www" folder and its sub-folders to your server. So on a typical LAMP box, this would be at /var/www 
+5. Open in your web browser the URL on your server where this "www" folder is located and follow the steps of installation presented by the OpenLabyrinth installer routine. 
+
+This will step you through the necessary checks, file permissions etc. Generally, you can just accept the default settings and it will work fine. 
 
 * If you have some issues with files permissions during installation then read this page: [How do I make files and folders writable for the web server?](https://github.com/olab/Open-Labyrinth/wiki/How-do-I-make-files-and-folders-writable-for-the-web-server%3F)
 

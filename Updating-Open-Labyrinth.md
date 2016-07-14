@@ -39,21 +39,21 @@ If you come across the error in folder permissions, then read the next page: [Ho
 
 ## **Update manually (for advanced users)**<br/>
 
-If you clone OpenLabyrinth not to the web-server folder and then manually copy folder "www" to your web-server folder, then follow the next steps:<br/>
+If you clone OpenLabyrinth not to the web-server folder and then manually copy project folder to your web-server folder, then follow the next steps:<br/>
 <br/>
 1) Open the folder which contains OpenLabyrinth from GitHub.<br/>
 <br/>
 2) Run GitHub command:<br/>
 ```git pull```<br/>
 <br/>
-3) Copy all folders and files from "www" folder to folder on your web-server except the next folders and files:<br/><br/>
+3) Copy all folders and files from this folder to folder on your web-server except the next folders and files:<br/><br/>
 _Folders:_<br/>
--installation<br/>
--application/config (copy only new files, don't replace old one)<br/>
+-www/installation<br/>
+-www/application/config (copy only new files, don't replace old one)<br/>
 <br/>
 _Files:_<br/>
--install.php<br/>
--application/bootstrap.php<br/>
+-www/install.php<br/>
+-www/application/bootstrap.php<br/>
 <br/>
 <p></p>
 4) To update the database just open the next URL in a web browser:<br/>
@@ -68,3 +68,23 @@ If update package does not include any updates to the database, you will see the
 _"New updates to the database were not found"_<br/>
 <br/>
 If you come across the error in folder permissions, then read the next page: [How do I make files and folders writable for the web server?](https://github.com/olab/Open-Labyrinth/wiki/How-do-I-make-files-and-folders-writable-for-the-web-server%3F)
+
+
+## Upgrade minor versions
+
+The following upgrading instructions are cumulative. That is, if you want to upgrade from version A to version C and there is version B between A and C, you need to follow the instructions for both A and B.
+
+### Upgrade from v3.4.0 to v3.5.0 (currently this is a release-candidate)
+1. Check system requirements:
+    * PHP 5.5.0 or higher
+2. Install Composer (https://getcomposer.org). When Composer has been installed, run `composer install` in the root 
+directory of the project (`/var/www/Open-Labyrinth`, but not in `/var/www/Open-Labyrinth/www`).
+3. Run `php vendor/bin/phinx migrate` in the same directory.
+
+### Upgrade from v3.3.x to v3.4.0
+1. Check system requirements:
+    * PHP 5.4.0 or higher
+    * MySQL server 5.5.3 or higher
+    * MySQL client libraries are version 5.5.3 or higher. If you’re using mysqlnd, 5.0.9 or higher.
+2. Please copy www/installation/h5p folder and paste it to www/files/
+3. Make sure that folder `www/files/h5p` has mode 0775. Execute `chmod -R 775 www/files/h5p` if required.

@@ -74,14 +74,14 @@ If you come across the error in folder permissions, then read the next page: [Ho
 
 The following upgrading instructions are cumulative. That is, if you want to upgrade from version A to version C and there is version B between A and C, you need to follow the instructions for both A and B.
 
-### Upgrade from v3.4.0 to v3.5.0 (currently this is a release-candidate)
+### Upgrade from v3.4.x to v3.5.x (currently this is a release-candidate)
 1. Check system requirements:
     * PHP 5.5.0 or higher
 2. Install Composer (https://getcomposer.org). When Composer has been installed, run `composer install` in the root 
 directory of the project (`/var/www/Open-Labyrinth`, but not in `/var/www/Open-Labyrinth/www`).
 3. Run `php vendor/bin/phinx migrate` in the same directory.
 
-### Upgrade from v3.3.x to v3.4.0
+### Upgrade from v3.3.x to v3.4.x
 1. Check system requirements:
     * PHP 5.4.0 or higher
     * MySQL server 5.5.3 or higher

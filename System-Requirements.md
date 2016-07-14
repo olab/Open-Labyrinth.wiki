@@ -12,3 +12,6 @@ Note: Semantic indexing and SPARQL features won't work with non-MySQL server, un
 * PHP 5.4.0 or higher
 * MySQL server 5.5.3 or higher
 * MySQL client libraries are version 5.5.3 or higher. If you’re using mysqlnd, 5.0.9 or higher.
+
+**OpenLabyrinth v3.5 (release-candidate)** requires the following changes in the server software:
+* PHP 5.5.0 or higher

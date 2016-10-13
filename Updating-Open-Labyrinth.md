@@ -53,7 +53,6 @@ _Folders:_<br/>
 <br/>
 _Files:_<br/>
 -www/install.php<br/>
--www/application/bootstrap.php<br/>
 <br/>
 <p></p>
 4) To update the database just open the next URL in a web browser:<br/>

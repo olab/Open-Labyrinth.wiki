@@ -1,6 +1,3 @@
-### (!) what's below is unsafe, don't do it !
-
-
 ## **Linux:**<br/>
 1. Go to the terminal.<br/>
 2. Switch current folder to web server folder:<br/>
